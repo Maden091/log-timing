@@ -1,1 +1,3 @@
-import re;from decimal import*;D=Decimal;print(f"{D(sum(map(D,re.findall(r'\btook=\s*(\d*\.?\d+)\s*ms\b',open(0).read())))).normalize():f}")
+import re,sys
+from decimal import*
+print(f"{sum(map(Decimal,re.findall(r'\btook\s*=\s*(\d*\.?\d+)\s*ms\b',sys.stdin.read())),Decimal(0)).normalize():f}")
